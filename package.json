@@ -1,0 +1,29 @@
+{
+  "name": "@solisoft/pdfx",
+  "version": "1.0.0",
+  "description": "A Node.js wrapper for the pdfx.fr API - the fastest, most eco-friendly PDF generation service for developers",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "pdf",
+    "pdfx",
+    "pdf-generation",
+    "api",
+    "invoice",
+    "factur-x",
+    "zugferd"
+  ],
+  "author": "Solisoft",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/solisoft/pdfx-js.git"
+  },
+  "homepage": "https://pdfx.fr",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
